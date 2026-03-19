@@ -1,0 +1,14 @@
+.card{
+    padding: 20px;
+    border: 2px solid black;
+    width: 100%;
+    font-size: x-large;
+    border-radius: 30px;
+    gap: 20px;
+    height: 100%;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 30px;
+}

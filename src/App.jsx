@@ -1,0 +1,20 @@
+import { Suspense } from 'react'
+import './App.css'
+import FoodSection from './Components/FoodSection/FoodSection'
+import Navbar from './Components/Navbar/Navbar'
+
+const foodFetchRes=fetch("https://www.themealdb.com/api/json/v1/1/search.php?f=a").then((res)=>res.json())
+
+function App() {
+
+  return (
+    <>
+    <Navbar></Navbar>
+    <Suspense fallback={<h1>Loading all the foods...................</h1>}>
+      <FoodSection foodFetchRes={foodFetchRes}></FoodSection>
+    </Suspense>
+    </>
+  )
+}
+
+export default App

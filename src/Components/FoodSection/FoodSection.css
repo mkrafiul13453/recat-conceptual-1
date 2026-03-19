@@ -1,0 +1,17 @@
+.food-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    width: 75%;
+}
+
+.food-container-parent{
+    display:  flex;
+    gap: 40px;
+    
+
+}
+
+.food-cart-section{
+    width: 25%;
+    background-color: rgba(255, 255, 0, 0.179);
+}
